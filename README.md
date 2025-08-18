@@ -52,32 +52,8 @@ This project builds an end-to-end pipeline to recognize spoken digits (0–9) us
 4. Launch demo app
    python app/app.py
    # Open the URL shown in the terminal to test with mic or file uploads.
+```
 
-
-# Usage
-
-1. Download dataset
-    
-    python download_fsdd.py
-
-2. Train model
-    
-    python -m src.train
-
-   This trains an SVM on MFCC features, prints accuracy and classification report, and saves the model as model.joblib.
-
-3. Run inference
-
-    Evaluate on the full test set:
-        python -m src.infer data_fsdd/test
-
-    Evaluate a single file:
-        python -m src.infer data_fsdd/test/3_unknown_42.wav
-
-4. Launch demo app
-    python app/app.py
-
-    Open the URL shown in the terminal to test with mic or file uploads.
 
 
 # Approach
