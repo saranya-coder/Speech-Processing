@@ -1,0 +1,16 @@
+.venv/
+venv/
+env/
+__pycache__/
+.vscode/
+.idea/
+data/
+datasets/
+data_fsdd/
+*.wav
+*.pt
+*.onnx
+*.ckpt
+*.bin
+*.joblib
+*.ipynb_checkpoints
