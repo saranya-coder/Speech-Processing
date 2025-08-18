@@ -7,3 +7,5 @@ joblib
 gradio
 matplotlib
 tqdm
+torch
+pandas
