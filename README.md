@@ -17,7 +17,6 @@ This project builds an end-to-end pipeline to recognize spoken digits (0–9) us
 ├── model.joblib # Saved model after training
 └── README.md
 
-
 ---
 
 ## Setup
