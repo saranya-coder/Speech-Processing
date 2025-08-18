@@ -21,7 +21,6 @@ This project builds an end-to-end pipeline to recognize spoken digits (0–9) us
 
 ## Setup
 
-```bash
 # 1. Create a virtual environment
 python -m venv .venv
 # Windows
