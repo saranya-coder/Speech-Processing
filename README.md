@@ -19,17 +19,19 @@ This project builds an end-to-end pipeline to recognize spoken digits (0–9) us
 
 ---
 
-## Setup
+# Setup
 
-1. Create a virtual environment
-      python -m venv .venv
-    Windows
-      .venv\Scripts\activate
-    macOS/Linux
-      source .venv/bin/activate
+```bash
+# 1. Create a virtual environment
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# macOS/Linux
+source .venv/bin/activate
 
-2. Install dependencies
-    pip install -r requirements.txt
+# 2. Install dependencies
+pip install -r requirements.txt
+```
 
 # Usage
 
@@ -58,20 +60,20 @@ This project builds an end-to-end pipeline to recognize spoken digits (0–9) us
 
 # Approach
 
-    1. Dataset preparation-
-    The Free Spoken Digit Dataset (FSDD) was downloaded and split into training and test sets using a custom script. Each audio file was stored with a clear naming convention that encodes the digit and     speaker.
+    1. Dataset preparation
+    #The Free Spoken Digit Dataset (FSDD) was downloaded and split into training and test sets using a custom script. Each audio file was stored with a clear naming convention that encodes the digit and     speaker.
 
-    2. Feature extraction-
-    For each audio file, Mel-Frequency Cepstral Coefficients (MFCCs) were extracted. MFCCs capture the spectral and temporal characteristics of speech and are widely used in speech recognition tasks.
+    2. Feature extraction
+    #For each audio file, Mel-Frequency Cepstral Coefficients (MFCCs) were extracted. MFCCs capture the spectral and temporal characteristics of speech and are widely used in speech recognition tasks.
 
-    3. Model training-
-    A Support Vector Machine (SVM) with an RBF kernel was trained on the MFCC features. Data was normalized using StandardScaler, and an 80/20 train-test split ensured a fair evaluation.
+    3. Model training
+    #A Support Vector Machine (SVM) with an RBF kernel was trained on the MFCC features. Data was normalized using StandardScaler, and an 80/20 train-test split ensured a fair evaluation.
 
-    4. Evaluation-
-    The trained model was evaluated on the test set, achieving high accuracy. An additional inference script was created to predict labels for new audio files or whole folders and display confidence scores.
+    4. Evaluation
+    #The trained model was evaluated on the test set, achieving high accuracy. An additional inference script was created to predict labels for new audio files or whole folders and display confidence scores.
 
     5. Demo application
-    A Gradio-based interface was built to allow real-time testing. Users can record or upload their own audio of spoken digits, and the model predicts the digit with a confidence score.
+    #A Gradio-based interface was built to allow real-time testing. Users can record or upload their own audio of spoken digits, and the model predicts the digit with a confidence score.
 
 
 # Results
