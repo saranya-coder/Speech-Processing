@@ -5,17 +5,17 @@ This project builds an end-to-end pipeline to recognize spoken digits (0–9) us
 
 ## Project Structure
 
-├── app/
-│ └── app.py # Gradio demo (mic/file input → prediction)
-├── src/
-│ ├── features.py # MFCC + delta feature extraction
-│ ├── train.py # Train and save SVM model
-│ └── infer.py # Run predictions on file/folder
-├── download_fsdd.py # Download and organize dataset
-├── data_fsdd/ # Data folder (created after download)
-├── requirements.txt # Dependencies
-├── model.joblib # Saved model after training
-└── README.md
+                ├── app/
+                │ └── app.py # Gradio demo (mic/file input → prediction)
+                ├── src/
+                │ ├── features.py # MFCC + delta feature extraction
+                │ ├── train.py # Train and save SVM model
+                │ └── infer.py # Run predictions on file/folder
+                ├── download_fsdd.py # Download and organize dataset
+                ├── data_fsdd/ # Data folder (created after download)
+                ├── requirements.txt # Dependencies
+                ├── model.joblib # Saved model after training
+                └── README.md
 
 ---
 
