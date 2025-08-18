@@ -21,15 +21,15 @@ This project builds an end-to-end pipeline to recognize spoken digits (0–9) us
 
 ## Setup
 
-# 1. Create a virtual environment
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
+1. Create a virtual environment
+      python -m venv .venv
+    Windows
+      .venv\Scripts\activate
+    macOS/Linux
+      source .venv/bin/activate
 
-# 2. Install dependencies
-pip install -r requirements.txt
+2. Install dependencies
+    pip install -r requirements.txt
 
 
 # Usage
@@ -42,7 +42,7 @@ pip install -r requirements.txt
     
     python -m src.train
 
-This trains an SVM on MFCC features, prints accuracy and classification report, and saves the model as model.joblib.
+   This trains an SVM on MFCC features, prints accuracy and classification report, and saves the model as model.joblib.
 
 3. Run inference
 
@@ -55,7 +55,7 @@ This trains an SVM on MFCC features, prints accuracy and classification report, 
 4. Launch demo app
     python app/app.py
 
-Open the URL shown in the terminal to test with mic or file uploads.
+    Open the URL shown in the terminal to test with mic or file uploads.
 
 
 # Approach
