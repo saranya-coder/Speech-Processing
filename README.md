@@ -59,6 +59,7 @@ pip install -r requirements.txt
 
 
 # Approach
+```bash
 
     1. Dataset preparation
     The Free Spoken Digit Dataset (FSDD) was downloaded and split into training and test sets using a custom script. Each audio file was stored with a clear naming convention that encodes the digit and     speaker.
@@ -74,7 +75,7 @@ pip install -r requirements.txt
 
     5. Demo application
     A Gradio-based interface was built to allow real-time testing. Users can record or upload their own audio of spoken digits, and the model predicts the digit with a confidence score.
-
+```
 
 # Results
 
