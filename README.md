@@ -33,7 +33,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 
-#Usage
+# Usage
 
 1. Download dataset
     
@@ -58,10 +58,11 @@ This trains an SVM on MFCC features, prints accuracy and classification report, 
 
 Open the URL shown in the terminal to test with mic or file uploads.
 
-##Approach
+
+# Approach
 
     1. Dataset preparation-
-    The Free Spoken Digit Dataset (FSDD) was downloaded and split into training and test sets using a custom script. Each audio file was stored with a clear naming convention that encodes the digit and speaker.
+    The Free Spoken Digit Dataset (FSDD) was downloaded and split into training and test sets using a custom script. Each audio file was stored with a clear naming convention that encodes the digit and     speaker.
 
     2. Feature extraction-
     For each audio file, Mel-Frequency Cepstral Coefficients (MFCCs) were extracted. MFCCs capture the spectral and temporal characteristics of speech and are widely used in speech recognition tasks.
@@ -76,7 +77,7 @@ Open the URL shown in the terminal to test with mic or file uploads.
     A Gradio-based interface was built to allow real-time testing. Users can record or upload their own audio of spoken digits, and the model predicts the digit with a confidence score.
 
 
-##Results
+# Results
 
     Training split (80/20 stratified)
     Accuracy: ~99.0%
