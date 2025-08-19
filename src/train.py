@@ -1,4 +1,3 @@
-# src/train.py
 import os
 import glob
 import numpy as np
